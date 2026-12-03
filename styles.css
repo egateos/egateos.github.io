@@ -107,3 +107,12 @@ h3 { font-size: 1.12rem; }
   .page-heading p, a { color: black; }
   .record { break-inside: avoid; }
 }
+
+/* Research profile additions */
+.research-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.research-card { background: var(--white); border: 1px solid var(--line); border-radius: .65rem; padding: 1.2rem; }
+.research-card h3 { color: var(--accent); margin-bottom: .45rem; }
+.research-card p { color: var(--muted); }
+.page-section p + p { margin-top: .7rem; }
+.cv-links li { margin-block: .35rem; }
+@media (max-width: 35rem) { .research-grid { grid-template-columns: minmax(0, 1fr); } }
